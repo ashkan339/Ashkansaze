@@ -1,2 +1,0 @@
-# Ashkansaze
-Ashkan apk
